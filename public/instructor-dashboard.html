@@ -896,11 +896,7 @@
                     notify(res.message);
                     loadAllData();
                 }
-                if (e.target.dataset.release && confirm("Change result visibility for students?")) {
-                    const res = await apiRequest("/instructor/quizzes/" + e.target.dataset.release + "/release-results", "POST");
-                    notify(res.message);
-                    loadAllData();
-                }
+               
                 if (e.target.dataset.toggleAns) {
                     const res = await apiRequest("/instructor/quizzes/" + e.target.dataset.toggleAns + "/toggle-answers", "POST");
                     notify(res.message);
